@@ -1,0 +1,5 @@
+# Callora — static site, no build step.
+# Website import runs as a Netlify Function in netlify/functions/.
+[build]
+  publish = "."
+  functions = "netlify/functions"
